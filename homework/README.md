@@ -10,6 +10,10 @@ Please fill out the form below to submit your homework:
 
 **All Homework is due the day after being assigned, at 6:00PM sharp!**
 
+| Unit 2 Homework  | Due Date: | 
+| ------------------------------------------------------------| :-------------------:| 
+| [EJS Lab](https://ga-curriculum.github.io/ejs-lab/canvas-landing-pages/seb.html)    | Sun 6-Dec | 
+
 | Unit 1 Homework  | Due Date: | 
 | ------------------------------------------------------------| :-------------------:| 
 | [Git and GitHub Lab](https://seb-bh.github.io/intro-to-git-and-github-lab/)    | Wed 21-Oct | 
