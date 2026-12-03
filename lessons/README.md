@@ -36,5 +36,6 @@
 | **Week 7**    |  |   |
 | [Intro to Full-Stack Development](https://ga-curriculum.github.io/intro-to-full-stack-development/canvas-landing-pages/seb)    | Sun 29 Nov | |
 | [HTTP Request/Response Cycle](https://seb-bh.github.io/http-request-response-cycle/)    | Sun 29 Nov | |
-| [Intro to Node](https://seb-bh.github.io/intro-to-node/)    | Sun 29 Nov | |
-| [Intro to Express](https://seb-bh.github.io/intro-to-express/)    | Mon 30 Nov | [Lecture Code]() |
+| [Intro to Node](https://seb-bh.github.io/intro-to-node/)    | Sun 29 Nov | [Lecture Code](https://github.com/SEB-PT-10/intro-to-node) |
+| [Intro to Express](https://seb-bh.github.io/intro-to-express/)    | Mon 30 Nov | [Lecture Code](https://github.com/SEB-PT-10/intro-to-express) |
+| [EJS](https://ga-curriculum.github.io/ejs/canvas-landing-pages/seb.html)    | Tue 1 Dec | [Lecture Code](https://github.com/SEB-PT-10/ejs) |
