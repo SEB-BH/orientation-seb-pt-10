@@ -29,3 +29,12 @@
 | **Week 5 - PROJECT WEEK**    |  |   |
 | [Project Toolkit](https://seb-bh.github.io/project-1-toolkit/)    | Sun 15 Nov | [Lecture Code](https://github.com/SEB-PT-10/project-toolkit) |
 | [Planning Your First Project](https://seb-bh.github.io/planning-a-browser-game/)    | Mon 16 Nov | [Lecture Code](https://github.com/SEB-PT-10/project-1) |
+
+
+| Unit 2 Lesson  | Date Delivered | Lecture Code |
+| ------------------------------------------------------------| -------------------| :--------: |
+| **Week 7**    |  |   |
+| [Intro to Full-Stack Development](https://ga-curriculum.github.io/intro-to-full-stack-development/canvas-landing-pages/seb)    | Sun 29 Nov | |
+| [HTTP Request/Response Cycle](https://seb-bh.github.io/http-request-response-cycle/)    | Sun 29 Nov | |
+| [Intro to Node](https://seb-bh.github.io/intro-to-node/)    | Sun 29 Nov | |
+| [Intro to Express](https://seb-bh.github.io/intro-to-express/)    | Mon 30 Nov | [Lecture Code]() |
