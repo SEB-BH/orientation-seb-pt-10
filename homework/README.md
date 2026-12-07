@@ -13,6 +13,7 @@ Please fill out the form below to submit your homework:
 | Unit 2 Homework  | Due Date: | 
 | ------------------------------------------------------------| :-------------------:| 
 | [EJS Lab](https://ga-curriculum.github.io/ejs-lab/canvas-landing-pages/seb.html)    | Sun 6-Dec | 
+| [MEN Stack CRUD App Lab](https://ga-curriculum.github.io/men-stack-crud-app-lab/canvas-landing-pages/seb.html)    | Sun 13-Dec | 
 
 | Unit 1 Homework  | Due Date: | 
 | ------------------------------------------------------------| :-------------------:| 
