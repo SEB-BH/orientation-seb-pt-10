@@ -39,3 +39,7 @@
 | [Intro to Node](https://seb-bh.github.io/intro-to-node/)    | Sun 29 Nov | [Lecture Code](https://github.com/SEB-PT-10/intro-to-node) |
 | [Intro to Express](https://seb-bh.github.io/intro-to-express/)    | Mon 30 Nov | [Lecture Code](https://github.com/SEB-PT-10/intro-to-express) |
 | [EJS](https://ga-curriculum.github.io/ejs/canvas-landing-pages/seb.html)    | Tue 1 Dec | [Lecture Code](https://github.com/SEB-PT-10/ejs) |
+| **Week 8**    |  |   |
+| [HTML Forms](https://seb-bh.github.io/html-forms/)    | Sun 6 Dec | [Lecture Code](https://github.com/SEB-PT-10/html-forms) |
+| [MEN Stack CRUD App Fruits 1/3](https://seb-pt-10.github.io/men-stack-crud-app-fruits-part-1/)    | Mon 7 Dec | [Lecture Code](https://github.com/SEB-PT-10/men-stack-crud-app-fruits-lecture) |
+| [MEN Stack CRUD App Fruits 2/3](https://seb-pt-10.github.io/men-stack-crud-app-fruits-part-2/)    | Tue 8 Dec | [Lecture Code](https://github.com/SEB-PT-10/men-stack-crud-app-fruits-lecture) |
