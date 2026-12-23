@@ -14,6 +14,8 @@ Please fill out the form below to submit your homework:
 | ------------------------------------------------------------| :-------------------:| 
 | [EJS Lab](https://ga-curriculum.github.io/ejs-lab/canvas-landing-pages/seb.html)    | Sun 6-Dec | 
 | [MEN Stack CRUD App Lab](https://ga-curriculum.github.io/men-stack-crud-app-lab/canvas-landing-pages/seb.html)    | Sun 13-Dec | 
+| [MEN Stack Debugging Lab](https://seb-bh.github.io/men-stack-debugging-lab/)    | Sun 27-Dec | 
+| [Project Kickoff Lab](https://github.com/SEB-BH/men-project-kickoff)    | Sun 27-Dec | 
 
 | Unit 1 Homework  | Due Date: | 
 | ------------------------------------------------------------| :-------------------:| 
