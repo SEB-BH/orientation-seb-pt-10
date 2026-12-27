@@ -46,3 +46,12 @@
 | [MEN Stack CRUD App Fruits 3/3](https://seb-pt-10.github.io/men-stack-crud-app-fruits-part-3/)    | Wed 9 Dec | [Lecture Code](https://github.com/SEB-PT-10/men-stack-crud-app-fruits-lecture) |
 | **Week 9**    |  |   |
 | [MEN Stack - Session Auth](https://seb-bh.github.io/men-stack-session-auth/)    | Sun 13 Dec | [Lecture Code](https://github.com/SEB-PT-10/men-auth-template) |
+| [MEN Stack - Session Auth Cont'd](https://seb-bh.github.io/men-stack-session-auth/)    | Mon 14 Dec | [Lecture Code](https://github.com/SEB-PT-10/men-auth-template) |
+| Holiday   | Tue 15 Dec | - |
+| Holiday   | Wed 16 Dec | - |
+| **Week 10**    |  |   |
+| [MEN Stack - Open House 1/2](https://seb-bh.github.io/men-stack-open-house-part-1/)    | Sun 20 Dec | [Lecture Code](https://github.com/SEB-PT-10/open-house-part-1-solution) |
+| [MEN Stack - Open House 1/2 Cont'd](https://seb-bh.github.io/men-stack-open-house-part-1/)    | Sun 20 Dec | [Lecture Code](https://github.com/SEB-PT-10/open-house-part-1-solution) |
+| [MEN Stack - Open House 2/2](https://seb-bh.github.io/men-stack-open-house-part-2/)    | Tue 22 Dec | [Lecture Code](https://github.com/SEB-PT-10/open-house) |
+| [MEN Stack - Open House 2/2 Cont'd](https://seb-bh.github.io/men-stack-open-house-part-2/)    | Wed 24 Dec | [Lecture Code](https://github.com/SEB-PT-10/open-house) |
+| **Week 5 - PROJECT WEEK**    |  |   |
