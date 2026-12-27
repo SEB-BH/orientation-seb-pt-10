@@ -43,3 +43,6 @@
 | [HTML Forms](https://seb-bh.github.io/html-forms/)    | Sun 6 Dec | [Lecture Code](https://github.com/SEB-PT-10/html-forms) |
 | [MEN Stack CRUD App Fruits 1/3](https://seb-pt-10.github.io/men-stack-crud-app-fruits-part-1/)    | Mon 7 Dec | [Lecture Code](https://github.com/SEB-PT-10/men-stack-crud-app-fruits-lecture) |
 | [MEN Stack CRUD App Fruits 2/3](https://seb-pt-10.github.io/men-stack-crud-app-fruits-part-2/)    | Tue 8 Dec | [Lecture Code](https://github.com/SEB-PT-10/men-stack-crud-app-fruits-lecture) |
+| [MEN Stack CRUD App Fruits 3/3](https://seb-pt-10.github.io/men-stack-crud-app-fruits-part-3/)    | Wed 9 Dec | [Lecture Code](https://github.com/SEB-PT-10/men-stack-crud-app-fruits-lecture) |
+| **Week 9**    |  |   |
+| [MEN Stack - Session Auth](https://seb-bh.github.io/men-stack-session-auth/)    | Sun 13 Dec | [Lecture Code](https://github.com/SEB-PT-10/men-auth-template) |
